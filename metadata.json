@@ -1,0 +1,7 @@
+{
+  "name": "Lumina Luxe E-Commerce",
+  "description": "A premium, AI-powered e-commerce experience featuring a minimalist design, smart shopping assistant, and seamless cart management.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
